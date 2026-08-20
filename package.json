@@ -1,0 +1,17 @@
+{
+  "name": "aurelia-hotel-wifi-api",
+  "version": "1.0.0",
+  "description": "Demo Node.js backend for the Aurelia Grand Hotel Wi-Fi portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
